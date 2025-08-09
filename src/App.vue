@@ -1,0 +1,12 @@
+<script setup>
+import { RouterLink, RouterView } from 'vue-router'
+import Header from '@/components/layout/Header.vue'
+</script>
+
+<template>
+  <main>
+    <Header />
+  <RouterView />
+  </main>
+</template>
+
